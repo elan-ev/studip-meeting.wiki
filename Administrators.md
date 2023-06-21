@@ -28,8 +28,37 @@ As the name suggests, this option is to choose whether _Meetings Default Slides_
 NOTE: To [Manage Default Slides](https://github.com/elan-ev/studip-meeting/wiki/Administrators#manage-default-slides), admin must switch to its view by selecting it in the sidebar and continue with managing them there.
 
 ### Drivers
+Every driver has 2 similar options:
+* `Allow this driver to be used` which enables the driver.
+* Display name
+
 #### BigBlueButton
-...
+BigBlueButton or BBB is the most common driver, and it contains the following options:
+![Screenshot 2023-06-21 at 16 17 31](https://github.com/elan-ev/studip-meeting/assets/53179227/0364f80f-6981-4469-b7cd-4a05a9feca76)
+
+##### Generic Options
+* Allow standard recordings
+* Allow Opencast recordings
+* Enable configuration of recordings
+* Start recording automatically by default
+* Allow automatically upload of materials
+* Welcome message
+##### Server Options
+Using Add Server button or using edit icon in the servers list item's action column opens a dialog to add or edit servers as follows:
+![Screenshot 2023-06-21 at 16 20 21](https://github.com/elan-ev/studip-meeting/assets/53179227/e21ad972-80f1-4d4c-8c56-29466dc7f515)
+
+* Active?: set a server to enabled/disabled.
+* Label: The name of the server to be displayed.
+* URL of the BBB server
+* API key (Salt)
+* Access via Proxy
+* Connection Timeout
+* Request Timeout
+* Max. number of participants: it works as a limitation for the specific server not to allow more than the number entered here for each meeting room created with this server.
+* Course type: set to be selected and used only in specific course type.
+* Description: A simple text to describe the server when selecting it to create meeting room.
+##### Presets
+
 #### DfnVc
 ...
 #### MicrosoftTeams

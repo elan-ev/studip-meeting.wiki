@@ -1,4 +1,4 @@
-# Howto create a working plugin version from the repo
+# How to create a working plugin version from the repo
 
 ## Master
 
@@ -12,7 +12,7 @@
 * Run `npm install`
 * Run `npm run build:prod`
 
-If your are developing you can replace the last step with:
+If you are developing, you can replace the last step with:
 * Run `npm run build:dev`
 
 To create a deployable zip:

@@ -7,6 +7,6 @@ This is intended to provide a comprehensive reference for users to understand al
 
 ### [Student manual](https://github.com/elan-ev/studip-meeting/wiki/Students)
 
-### [Others functionalities](https://github.com/elan-ev/studip-meeting/wiki/Others)
+### [Others functionalities](https://github.com/elan-ev/studip-meeting/wiki/Other-functionalities)
 
 ### [Developers manual](https://github.com/elan-ev/studip-meeting/wiki/Developers)

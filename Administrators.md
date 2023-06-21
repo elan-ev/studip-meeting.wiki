@@ -25,7 +25,7 @@ This option provides an extra email for the feedback features (report problem) t
 This provides the feature to show an extra Privacy notification to the users when a meeting is being recorded.
 #### Use Stud.IP for default slides
 As the name suggests, this option is to choose whether _Meetings Default Slides_ mechanism (Stud.IP) should be responsible for the default slides in meetings mostly BBB or the server itself.
-NOTE: To Manage Default Slides, admin must switch the its view and continue with managin them there.
+NOTE: To [Manage Default Slides](https://github.com/elan-ev/studip-meeting/wiki/Administrators#manage-default-slides), admin must switch to its view by selecting it in the sidebar and continue with managing them there.
 
 ### Drivers
 #### BigBlueButton

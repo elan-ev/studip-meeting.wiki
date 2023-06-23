@@ -1,8 +1,8 @@
-###How to create a working plugin version from the repo
-####Master
+### How to create a working plugin version from the repo
+#### Master
 Clone the repo
 Run composer install
-####Branch V2
+#### Branch V2
 Clone the repo and switch to the V2 branch
 Run composer install
 Run npm install

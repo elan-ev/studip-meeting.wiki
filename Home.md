@@ -22,4 +22,6 @@ To create a deployable zip:
 
 Run `npm run zip`
 
+### User manual
 
+for more info on how to use this plugin, refer to [Stud.IP user help - Meetings](https://hilfe.studip.de/help/4.0/en/Basis/Meetings)

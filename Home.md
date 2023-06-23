@@ -1,12 +1,15 @@
-Welcome to Wiki page of this plugin.
-This is intended to provide a comprehensive reference for users to understand all the features and functionalities of this plugin.
+###How to create a working plugin version from the repo
+####Master
+Clone the repo
+Run composer install
+####Branch V2
+Clone the repo and switch to the V2 branch
+Run composer install
+Run npm install
+Run npm run build:prod
+If your are developing you can replace the last step with:
 
-### [Administrators manual](https://github.com/elan-ev/studip-meeting/wiki/Administrators)
+Run npm run build:dev
+To create a deployable zip:
 
-### [Teachers manual](https://github.com/elan-ev/studip-meeting/wiki/Teachres)
 
-### [Student manual](https://github.com/elan-ev/studip-meeting/wiki/Students)
-
-### [Others functionalities](https://github.com/elan-ev/studip-meeting/wiki/Other-functionalities)
-
-### [Developers manual](https://github.com/elan-ev/studip-meeting/wiki/Developers)

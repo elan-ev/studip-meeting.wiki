@@ -5,7 +5,7 @@ Mit dieser API kann auf viele relevante Daten des Meetings-Plugins zugegriffen w
 
 Die API ist unter der URI zu erreichen:
 
-https://<meine.studip.installation.de>/<eventuell-mit-pfad>/plugins.php/meetingplugin/api/<routen>
+`https://<meine.studip.installation.de>/<eventuell-mit-pfad>/plugins.php/meetingplugin/api/<routen>`
 
 Die Routen sind in der [RouteMap](https://github.com/elan-ev/studip-meeting/blob/master/lib/RouteMap.php) hinterlegt.
 

@@ -1,7 +1,7 @@
 
-Willkommen bei der API des Stud.IP-Meetings-Plugins.
+Willkommen bei den API-Routes des Stud.IP-Meetings-Plugins.
 
-Mit dieser API kann auf viele relevante Daten des Meetings-Plugins zugegriffen werden.
+Mit diesen API-Routes kann auf viele relevante Daten des Meetings-Plugins zugegriffen werden.
 
 Die API ist unter der URI zu erreichen:
 

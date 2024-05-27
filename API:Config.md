@@ -1,17 +1,17 @@
 ### ConfigAdd
-`.../meetingplugin/api/config`
+`POST` `.../meetingplugin/api/config`
 
 ### ConfigDelete
-`.../meetingplugin/api/config/<id>`
+`DELETE` `.../meetingplugin/api/config/<id>`
 
 ### ConfigEdit
-`.../meetingplugin/api/config/<id>`
+`PUT` `.../meetingplugin/api/config/<id>`
 
 ### ConfigList
-`.../meetingplugin/api/config/list`
+`GET` `.../meetingplugin/api/config/list`
 
 ### ConfigListCourse
-`.../meetingplugin/api/course/<course-id>/config`
+`GET` `.../meetingplugin/api/course/<course-id>/config`
 
 ### ConfigShow
-`.../meetingplugin/api/config/<id>`
+`GET` `.../meetingplugin/api/config/<id>`

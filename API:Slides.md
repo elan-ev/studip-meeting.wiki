@@ -47,4 +47,4 @@ _admin route_
 ### TemplateUpload
 _admin route_
 
-`GET` `.../meetingplugin/api/default_slide/template`
+`POST` `.../meetingplugin/api/default_slide/template`

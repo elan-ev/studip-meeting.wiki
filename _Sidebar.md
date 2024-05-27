@@ -2,7 +2,7 @@
 * [API](https://github.com/elan-ev/studip-meeting/wiki/API)
     * [Config](https://github.com/elan-ev/studip-meeting/wiki/API:Config)
     * [Feedback](https://github.com/elan-ev/studip-meeting/wiki/API:Feedback)
-    * [Folders](https://github.com/elan-ev/studip-meeting/wiki/API:Folder)
+    * [Folders](https://github.com/elan-ev/studip-meeting/wiki/API:Folders)
     * [Recordings](https://github.com/elan-ev/studip-meeting/wiki/API:Recordings)
     * [Rooms](https://github.com/elan-ev/studip-meeting/wiki/API:Rooms)
     * [Slides](https://github.com/elan-ev/studip-meeting/wiki/API:Slides)

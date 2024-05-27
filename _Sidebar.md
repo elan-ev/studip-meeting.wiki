@@ -1,5 +1,5 @@
 * [Home](https://github.com/elan-ev/studip-meeting/wiki)
-* [API-Routes](https://github.com/elan-ev/studip-meeting/wiki/API-Routes)
+* [API‐Routes](https://github.com/elan-ev/studip-meeting/wiki/API‐Routes)
     * [Config](https://github.com/elan-ev/studip-meeting/wiki/API:Config)
     * [Feedback](https://github.com/elan-ev/studip-meeting/wiki/API:Feedback)
     * [Folders](https://github.com/elan-ev/studip-meeting/wiki/API:Folders)

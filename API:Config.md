@@ -32,8 +32,3 @@ _authenticated route_
 `GET` `.../meetingplugin/api/course/<course-id>/config`
 
 Liefert die Einstellungen des Meetings-Plugins für eine Veranstaltung.
-
-### ConfigShow
-_admin route_
-
-`GET` `.../meetingplugin/api/config/<id>`

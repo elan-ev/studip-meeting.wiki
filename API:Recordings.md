@@ -6,7 +6,7 @@ _authenticated route_
 ### RecordingList
 _authenticated route_
 
-`GET` `.../meetingplugin/api//rooms/<course-id>/<room-id>/recordings`
+`GET` `.../meetingplugin/api/rooms/<course-id>/<room-id>/recordings`
 
 ### RecordingShow
 _authenticated route_

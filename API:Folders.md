@@ -6,7 +6,7 @@ _authenticated route_
 ### FolderList
 _authenticated route_
 
-`GET` `.../meetingplugin/api//folders/<course-id>/<folder-id>`
+`GET` `.../meetingplugin/api/folders/<course-id>/<folder-id>`
 
 ### FolderUploadFile
 _authenticated route_
